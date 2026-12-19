@@ -1,0 +1,29 @@
+# Provisional Cloudflare Workers + D1 configuration EXAMPLE.
+# Not a deployment: no account, no database, and no IDs exist. database_id is
+# intentionally absent; inventing one would be a false claim. Secrets are set
+# with `wrangler secret put` at deployment time by the account owner and never
+# live in this file: IP_HASH_SECRET, OPERATOR_TOKEN, RESEND_API_KEY.
+name = "ffa-intake"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ffa-intake"
+# database_id = ""  # BLOCKER: requires a Cloudflare account and `wrangler d1 create`
+
+[vars]
+# Every origin that serves a form which POSTs to this Worker must be listed
+# EXACTLY here, or its submissions are rejected: the public site origin AND
+# the Worker origin that serves the no-JS forms (browsers send that origin
+# on native POSTs). No wildcards; a missing origin fails closed with 403.
+ALLOWED_ORIGINS = "https://foundfromabove.com,https://intake.foundfromabove.com"
+OPERATOR_BASE_URL = "https://intake.foundfromabove.com"
+# Placeholders only (invalid domains on purpose): no real notification
+# recipient or sender is approved by this example. Set the real values at
+# deployment time, with the owner's approval, via the deployment process.
+NOTIFY_FROM = "Found From Above <notify@invalid.example>"
+NOTIFY_TO = "operator@invalid.example"
+
+[triggers]
+crons = ["*/2 * * * *", "17 * * * *"]

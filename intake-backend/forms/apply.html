@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Apply for the Found From Above Founding Pilot Program. Free verified listing for year one for Part 107 insured thermal drone pilots.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/icon-512.png" sizes="512x512">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#13251b">
+<title>Apply to Fly | Found From Above</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Found From Above">
+<meta property="og:title" content="Apply to Fly | Found From Above">
+<meta property="og:description" content="Apply for the Found From Above Founding Pilot Program. Free verified listing for year one for Part 107 insured thermal drone pilots.">
+<meta property="og:url" content="https://foundfromabove.com/apply.html">
+  <link rel="canonical" href="https://foundfromabove.com/apply.html">
+<meta property="og:image" content="https://foundfromabove.com/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f4ef;
+  --surface:#ffffff;
+  --surface-2:#ece9e0;
+  --ink:#1d2a21;
+  --muted:#55645a;
+  --line:#d9d3c4;
+  --forest:#1e3a2a;
+  --forest-deep:#13251b;
+  --forest-text:#eef3ee;
+  --accent:#c2570f;
+  --accent-hover:#a84a0c;
+  --accent-soft:#fbeadd;
+  --input-bg:#ffffff;
+  --shadow:0 10px 30px rgba(19,37,27,.12);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#101511;
+    --surface:#1a211c;
+    --surface-2:#222b24;
+    --ink:#edf2ed;
+    --muted:#a7b3a9;
+    --line:#334037;
+    --forest:#1e3a2a;
+    --forest-deep:#0d1a12;
+    --accent:#e07a2e;
+    --accent-hover:#ec8a44;
+    --accent-soft:#3a2415;
+    --input-bg:#141a15;
+    --shadow:0 10px 30px rgba(0,0,0,.4);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Barlow",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:var(--accent)}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;line-height:1.02;margin:0;text-transform:uppercase;letter-spacing:.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:50;background:var(--forest-deep);color:#fff}
+.nav-in{max-width:1160px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:24px;letter-spacing:.04em;text-transform:uppercase;color:#fff;text-decoration:none;line-height:1}
+.brand span{color:#f0a35e}
+.nav-links{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.nav-links a{color:#dfe8df;text-decoration:none;font-weight:600;font-size:15px}
+.nav-links a:hover{color:#fff}
+.nav-cta{background:var(--accent);color:#fff !important;padding:9px 16px;border-radius:6px}
+.nav-cta:hover{background:var(--accent-hover)}
+
+/* Hero */
+.hero{position:relative;color:#fff;background:#0d1a12}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,20,13,.88) 0%,rgba(10,20,13,.68) 52%,rgba(10,20,13,.22) 100%)}
+.hero-in{position:relative;padding:84px 0 76px;max-width:760px}
+.hero-kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:20px}
+.hero h1{font-size:clamp(54px,9vw,104px);font-weight:700}
+.hero h1 em{font-style:normal;color:#f0a35e}
+.hero-tag{font-size:clamp(22px,3.4vw,34px);font-weight:600;line-height:1.25;margin:18px 0 14px;max-width:640px}
+.hero-sub{font-size:18px;color:#e2eae2;max-width:580px;margin:0 0 30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:8px;font-size:17px;border:2px solid transparent;text-align:center}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-hover)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.7)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-note{margin-top:22px;font-size:14.5px;color:#cfe0cf}
+
+/* Trust strip */
+.trust{background:var(--forest);color:var(--forest-text)}
+.trust-in{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.trust-item{padding:20px 18px;border-left:1px solid rgba(255,255,255,.16)}
+.trust-item:first-child{border-left:none}
+.trust-item strong{display:block;font-family:"Barlow Condensed",sans-serif;font-size:21px;text-transform:uppercase;letter-spacing:.03em}
+.trust-item span{font-size:14.5px;color:#c8d6c8}
+
+/* Sections */
+section{padding:72px 0}
+.sec-head{max-width:720px;margin-bottom:34px}
+.sec-head h2{font-size:clamp(36px,5vw,52px);font-weight:700}
+.sec-head h1{font-size:clamp(36px,5vw,52px);font-weight:700}
+.sec-head p{color:var(--muted);font-size:18px;margin:12px 0 0}
+.label{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--accent);margin-bottom:10px}
+
+/* Services */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.card img{height:210px;width:100%;object-fit:cover}
+.card-body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:30px}
+.price{font-size:19px;font-weight:700}
+.price small{font-weight:600;color:var(--muted);font-size:14px;display:block}
+.card p{margin:0;color:var(--muted)}
+.coverage{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:14.5px;font-weight:600}
+.states{font-weight:500;color:var(--muted);font-size:14px}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:var(--surface-2);border-radius:14px;padding:26px}
+.step-num{width:46px;height:46px;border-radius:50%;background:var(--forest);color:#fff;display:flex;align-items:center;justify-content:center;font-family:"Barlow Condensed",sans-serif;font-size:24px;font-weight:700;margin-bottom:14px}
+.step h3{font-size:26px;margin-bottom:8px}
+.step p{margin:0;color:var(--muted)}
+
+/* Verify */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:start}
+.checklist{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:14px}
+.checklist li{display:flex;gap:12px;align-items:flex-start}
+.check{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--forest);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.check svg{width:14px;height:14px}
+.checklist strong{display:block}
+.checklist span{color:var(--muted)}
+.note-box{background:var(--accent-soft);border:1px solid var(--line);border-radius:12px;padding:22px}
+.note-box h3{font-size:25px;margin-bottom:8px}
+.note-box p{margin:0 0 10px}
+.note-box p:last-child{margin-bottom:0}
+
+/* Pilots dark band */
+.pilots{background:var(--forest-deep);color:#eef3ee}
+.pilots .sec-head p{color:#c2d0c2}
+.pilots-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:30px}
+.pilot-point{border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:22px;background:rgba(255,255,255,.05)}
+.pilot-point h3{font-size:25px;margin-bottom:8px;color:#f0a35e}
+.pilot-point p{margin:0;color:#d4ded4}
+.req{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.req span{background:#fff;color:#13251b;font-weight:700;padding:8px 13px;border-radius:999px;font-size:14.5px}
+
+/* Thanks */
+.thanks{display:none;background:#e7f4e4;border:2px solid #2f7a2e;color:#173d16;border-radius:12px;padding:20px 22px;margin:26px auto 0;max-width:1160px}
+@media (prefers-color-scheme: dark){.thanks{background:#18301a;border-color:#4c9a4c;color:#d9f0d7}}
+.thanks.show{display:block}
+.thanks strong{font-size:19px}
+
+/* Forms */
+.forms{background:var(--surface-2)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.form-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:28px;box-shadow:var(--shadow)}
+.form-card h2{font-size:36px}
+.form-card>p{color:var(--muted);margin:10px 0 22px}
+.field{margin-bottom:15px}
+.field label{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}
+.field label .opt{font-weight:500;color:var(--muted)}
+input[type=text],input[type=tel],input[type=email],input[type=number],input[type=datetime-local],select,textarea{
+  width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:8px;background:var(--input-bg);color:var(--ink);font:inherit;font-size:16px}
+textarea{min-height:92px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.checks label{display:flex;gap:9px;align-items:center;font-weight:600;font-size:15.5px;background:var(--surface-2);padding:10px 12px;border-radius:8px;cursor:pointer}
+.checks input{width:19px;height:19px;accent-color:var(--accent)}
+.radio-row{display:flex;gap:10px}
+.radio-row label{flex:1;display:flex;gap:8px;align-items:center;justify-content:center;font-weight:600;background:var(--surface-2);padding:10px;border-radius:8px;cursor:pointer}
+.radio-row input{accent-color:var(--accent);width:18px;height:18px}
+.submit{width:100%;background:var(--accent);color:#fff;border:none;padding:15px;border-radius:8px;font:inherit;font-weight:700;font-size:17px;cursor:pointer;margin-top:6px}
+.submit:hover{background:var(--accent-hover)}
+.fine{font-size:13.5px;color:var(--muted);margin-top:12px;text-align:center}
+
+/* FAQ */
+.faq-list{max-width:820px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-bottom:11px;padding:0 20px}
+summary{cursor:pointer;font-weight:700;font-size:18px;padding:17px 0;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;color:var(--accent);line-height:1}
+details[open ] summary::after{content:"\2212"}
+details p{margin:0 0 18px;color:var(--muted)}
+
+/* Footer */
+footer{background:var(--forest-deep);color:#cfe0cf;padding:46px 0}
+.foot{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;align-items:flex-start}
+.foot .brand{font-size:28px}
+.foot p{margin:8px 0 0;max-width:420px;color:#a9bda9;font-size:15px}
+.foot a{color:#f0a35e}
+.foot-links{display:grid;gap:7px;font-size:15.5px}
+.foot-links a{color:#dfe8df;text-decoration:none}
+.foot-links a:hover{text-decoration:underline}
+.copy{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18);font-size:13.5px;color:#93a893;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+
+@media (max-width:900px){
+  .services,.steps,.pilots-grid{grid-template-columns:1fr}
+  .split,.form-grid{grid-template-columns:1fr}
+  .trust-in{grid-template-columns:1fr 1fr}
+  .trust-item{border-left:none;border-top:1px solid rgba(255,255,255,.16)}
+  section{padding:54px 0}
+  .hero-in{padding:58px 0 54px}
+  .btn{flex:1}
+  .row2{grid-template-columns:1fr}
+  .nav-links{gap:13px}
+  .nav-links a{font-size:14px}
+}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+
+<style>
+.form-single{max-width:780px;margin:0 auto}
+.next-steps{max-width:780px;margin:26px auto 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px 26px}
+.next-steps h3{margin:0 0 10px;color:var(--forest);font-size:20px}
+.next-steps ol,.next-steps ul{margin:0 0 0 20px;padding:0}
+.next-steps li{margin:6px 0}
+</style>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J8VZSL0N9B"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-J8VZSL0N9B');
+</script>
+</head>
+<body>
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="/">Found <span>From Above</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/#services">Services</a>
+      <a href="/#how">How it works</a>
+      <a href="/apply.html">For pilots</a>
+      <a href="/#faq">FAQ</a>
+      <a href="tel:+14235563927">(423) 556-3927</a>
+        <a class="nav-cta" href="/request.html">Request a search</a>
+    </nav>
+  </div>
+</header>
+<section class="forms">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="label">For pilots</div>
+      <h1>Apply to fly with Found From Above</h1>
+      <p>Join the Founding Pilot Program. Year one listing is free, deposits are collected up front, and you set your own rates. We charge 10 percent only when a job books through the platform.</p>
+    </div>
+    <div class="wrap">
+      <div class="thanks" id="thanks" role="status">
+    <strong>Thank you. Your submission is in.</strong><br>
+    We review every application by hand, including Part 107 and insurance details, and will be in touch shortly. Questions about applying? Email us at <a href="mailto:pilots@foundfromabove.com">pilots@foundfromabove.com</a>.
+  </div>
+    </div>
+    <div class="form-single">
+<div class="form-card" id="pilot-form">
+        <h2>Pilot application</h2>
+        <p>Fly thermal and want paid search work? Apply for the Founding Pilot Program. Year one listing is free.</p>
+        <noscript>
+        <style>form[data-intake-form]{display:none !important}</style>
+        <div class="noscript-route" role="note" style="border:2px solid currentColor;padding:16px;margin:16px 0">
+          <p><strong>JavaScript is off, so this version of the form cannot give you a safe receipt.</strong></p>
+          <p>Do not fill in the hidden form: without JavaScript it cannot protect a retry, and anything entered here would be lost. Use the no-JavaScript form instead. It is issued with its own submission reference before you type anything, and retrying it with the same details returns your original receipt instead of creating a second submission.</p>
+          <p><a href="__INTAKE_ENDPOINT__/intake/form/pilot-application" style="font-weight:bold">Continue to the no-JavaScript form</a></p>
+        </div>
+        </noscript>
+        <form action="__INTAKE_ENDPOINT__/intake/pilot-application" method="POST" data-intake-form="pilot_application">
+
+
+          <input type="hidden" name="submission_id" value="">
+          <div style="display:none" aria-hidden="true"><label>Company website<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
+          <div class="row2">
+            <div class="field"><label for="p-name">Your name *</label><input id="p-name" type="text" name="name" required autocomplete="name"></div>
+            <div class="field"><label for="p-biz">Business name</label><input id="p-biz" type="text" name="business_name"></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="p-phone">Phone *</label><input id="p-phone" type="tel" name="phone" required autocomplete="tel"></div>
+            <div class="field"><label for="p-email">Email *</label><input id="p-email" type="email" name="email" required autocomplete="email"></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="p-city">City *</label><input id="p-city" type="text" name="city" required></div>
+            <div class="field"><label for="p-state">State *</label><input id="p-state" type="text" name="state" required></div>
+          </div>
+          <div class="field"><label for="p-radius">Service radius (miles)</label><input id="p-radius" type="number" name="service_radius_miles" min="0" inputmode="numeric" placeholder="For example, 60"></div>
+          <div class="field"><label>Services offered (check all that apply)</label>
+            <div class="checks">
+              <label><input type="checkbox" name="service_deer_recovery" value="Yes"> Deer recovery</label>
+              <label><input type="checkbox" name="service_pet_search" value="Yes"> Pet search</label>
+              <label><input type="checkbox" name="service_livestock_recovery" value="Yes"> Livestock recovery</label>
+              <label><input type="checkbox" name="service_herd_survey" value="Yes"> Herd survey</label>
+            </div>
+          </div>
+          <div class="field"><label for="p-aircraft">Aircraft and thermal camera model</label><input id="p-aircraft" type="text" name="aircraft_and_thermal_camera" placeholder="For example, DJI Matrice 4T"></div>
+          <div class="row2">
+            <div class="field"><label>FAA Part 107?</label>
+              <div class="radio-row">
+                <label><input type="radio" name="part_107" value="Yes"> Yes</label>
+                <label><input type="radio" name="part_107" value="No"> No</label>
+              </div>
+            </div>
+            <div class="field"><label>Insured?</label>
+              <div class="radio-row">
+                <label><input type="radio" name="insured" value="Yes"> Yes</label>
+                <label><input type="radio" name="insured" value="No"> No</label>
+              </div>
+            </div>
+          </div>
+          <div class="field"><label for="p-pricing">Typical pricing</label><input id="p-pricing" type="text" name="typical_pricing" placeholder="For example, $350 per search plus $100 if found"></div>
+          <div class="field"><label for="p-web">Website or social link</label><input id="p-web" type="text" name="website_or_social" placeholder="https://"></div>
+          <div class="field"><label for="p-notes">Anything else</label><textarea id="p-notes" name="anything_else"></textarea></div>
+          <button class="submit" type="submit">Send pilot application</button>
+          <p class="fine">Submitting saves your application in our system and shows you a receipt number. We verify credentials before any listing goes live. By applying, you agree to our <a href="/terms.html">Terms of Use</a> and <a href="/privacy.html">Privacy Policy</a>.</p>
+        </form>
+      </div>
+    </div>
+    <div class="next-steps">
+      <h3>Before you apply, you will need</h3>
+      <ul><li>An FAA Part 107 Remote Pilot certificate.</li><li>Current liability insurance for your drone work.</li><li>A thermal equipped drone.</li></ul>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="/" style="color:#fff;text-decoration:none">Found <span style="color:#f0a35e">From Above</span></a>
+        <p>Lost deer. Lost dogs. Lost livestock. Found from above. A booking network for verified thermal drone recovery pilots.</p>
+        <p>Contact: <a href="mailto:hello@foundfromabove.com">hello@foundfromabove.com</a> or <a href="tel:+14235563927">(423) 556-3927</a></p>
+      </div>
+      <div class="foot-links">
+        <a href="/#services">Services and pricing</a>
+        <a href="/#how">How it works</a>
+        <a href="/apply.html">Founding Pilot Program</a>
+        <a href="/request.html">Request a search</a>
+        <a href="/apply.html">Join as a pilot</a>
+        <a href="/#faq">FAQ</a>
+      </div>
+      <div class="foot-links">
+        <span style="color:#fff;font-weight:700">Visit us</span>
+        <a href="https://foundfromabove.com">foundfromabove.com</a>
+      </div>
+      <div class="foot-links">
+        <span style="color:#fff;font-weight:700">Legal</span>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Use</a>
+        <a href="/disclaimer.html">Disclaimer</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>Copyright 2026 Post Up, LLC, operating as Found From Above. All rights reserved.</span>
+      <span>Deer recovery offered only where state law allows it.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  function checkThanks(){
+    if(window.location.hash === '#thanks'){
+      var el = document.getElementById('thanks');
+      if(el){
+        el.classList.add('show');
+        el.scrollIntoView({behavior:'smooth', block:'center'});
+      }
+    }
+  }
+  window.addEventListener('hashchange', checkThanks);
+  checkThanks();
+})();
+</script>
+
+<script>
+document.querySelectorAll('a[href^="tel:"], a[href^="sms:"]').forEach(function (a) {
+  a.addEventListener('click', function () {
+    if (typeof gtag === 'function') {
+      gtag('event', 'contact_click', { method: a.getAttribute('href').indexOf('tel:') === 0 ? 'call' : 'text', page_path: location.pathname });
+    }
+  });
+});
+</script>
+
+<script>
+// STAGING ONLY v2 (revision 3): owned intake integration. Endpoint is a
+// placeholder until a host decision, account, and deployment approval exist.
+// Recovery rules (mirrors src/client-recovery.js, tested there):
+// - One cryptographic key per logical submission. The key AND, while an
+//   outcome is unresolved, a snapshot of the exact payload live in
+//   sessionStorage, so a reload restores both. The snapshot holds your own
+//   entries, stays in this tab, is sent nowhere except back to the intake
+//   endpoint as the retry itself, and is cleared on a confirmed outcome.
+// - A retry is only automatic when it is byte-identical to the snapshot.
+//   Editing fields while an outcome is unresolved NEVER sends the edit
+//   under the old key: the first payload to COMMIT wins, not the first
+//   invoked, so an edit could become the stored submission and turn the
+//   original into a conflict. Edits get an explicit choice instead.
+// - A duplicated tab clones sessionStorage and can inherit the key. Tabs
+//   announce themselves on a BroadcastChannel; a clone that finds its tab
+//   id already occupied does not reuse the key and is offered its own.
+// - If sessionStorage is unavailable, recovery across a reload cannot be
+//   assured: the panel then offers status check and manual reconciliation
+//   guidance rather than calling any retry safe.
+(function(){
+  var form = document.querySelector('form[data-intake-form]');
+  if(!form) return;
+  var kind = form.getAttribute('data-intake-form');
+  var K_ID = 'ffa_v2_submission_id_' + kind, K_PEND = 'ffa_v2_pending_' + kind, K_TAB = 'ffa_v2_tab_' + kind;
+  var btn = form.querySelector('button[type="submit"]');
+  var storageOk = true;
+  function sget(k){ try { return sessionStorage.getItem(k); } catch(e){ storageOk = false; return null; } }
+  function sset(k,v){ try { sessionStorage.setItem(k,v); } catch(e){ storageOk = false; } }
+  function sdel(k){ try { sessionStorage.removeItem(k); } catch(e){ storageOk = false; } }
+  if(!window.crypto || !crypto.randomUUID){
+    btn.disabled = true;
+    btn.textContent = 'This browser cannot submit safely. Please email hello@foundfromabove.com.';
+    return;
+  }
+  function mint(){ return crypto.randomUUID(); }
+  var tabId = sget(K_TAB);
+  if(!tabId){ tabId = mint(); sset(K_TAB, tabId); }
+  var id = sget(K_ID);
+  if(!id){ id = mint(); sset(K_ID, id); }
+  var pending = null;
+  try { pending = JSON.parse(sget(K_PEND) || 'null'); } catch(e){ pending = null; }
+  if(pending && pending.key !== id) pending = null;
+  var cloned = false;
+  function panel(html){
+    var el = document.getElementById('thanks');
+    if(el){ el.classList.add('show'); el.innerHTML = html; el.scrollIntoView({behavior:'smooth', block:'center'}); }
+  }
+  function setKey(newId){ id = newId; sset(K_ID, id); form.querySelector('input[name="submission_id"]').value = id; }
+  setKey(id);
+  function serialize(){ return new URLSearchParams(new FormData(form)).toString(); }
+  function clearPending(){ pending = null; sdel(K_PEND); }
+  function savePending(){ if(pending) sset(K_PEND, JSON.stringify(pending)); }
+  function checkStatus(){
+    // Payload-aware: send the pending snapshot's fields (minus the key
+    // field) so the server can say whether the record under this key holds
+    // OUR details or different ones. Only a same-payload match confirms
+    // receipt and clears state. Clone detection is best effort (it needs
+    // another live tab to answer, and BroadcastChannel may be unavailable
+    // or the other tab suspended); this comparison is the backstop, and
+    // the server's first-commit-wins conflict is the final guard.
+    var body = new URLSearchParams({ key: id });
+    if(pending){
+      new URLSearchParams(pending.payload).forEach(function(v, k){ if(k !== 'submission_id') body.append(k, v); });
+    }
+    return fetch('__INTAKE_ENDPOINT__/intake/by-key', { method:'POST', headers:{ 'content-type':'application/x-www-form-urlencoded' }, body: body })
+      .then(function(r){ return r.json(); });
+  }
+  function wireCheck(){
+    var c = document.getElementById('ffa-check');
+    if(c) c.addEventListener('click', function(){ checkStatus().then(function(s){
+      if(s.receipt_id && s.match === 'same'){ clearPending(); panel('<strong>Your submission was received.</strong><br>Receipt: ' + s.receipt_id + ', and its details match yours.'); }
+      else if(s.receipt_id && s.match === 'different'){ panel('<strong>This reference holds a record with different details.</strong><br>Receipt ' + s.receipt_id + ' exists, but it is not the submission in this tab: another payload won this reference, which can happen if the form was duplicated across tabs. Your entries here are NOT confirmed and have not been cleared. Do not resubmit under this reference. Email hello@foundfromabove.com with this reference so the two can be reconciled, or discard this reference and start your own submission.'); }
+      else if(s.receipt_id){ panel('<strong>A record exists for this reference.</strong><br>Receipt: ' + s.receipt_id + '. Its details could not be compared here, so this tab stays unresolved until a check can compare them.'); }
+      else { panel('<strong>No submission is visible yet for this reference.</strong><br>That does not prove nothing was saved: a save can land after a timeout. Keep the same details and use the retry on the form, or check again later. If you email hello@foundfromabove.com, mention that your submission outcome is unknown so it can be reconciled by reference.'); wireCheck(); }
+    }); });
+  }
+  var unknownHtml = '<strong>We could not confirm your submission.</strong><br>The result is unknown: it may have been saved, and a save can still land after a timeout. Do not change your details and do not assume it was lost. Retrying from this form resends your exact original entries under the same reference, which is the only automatic retry that is safe.<br><button type="button" id="ffa-check">Check status</button>';
+  // Occupancy: a duplicated tab inherits our tab id through cloned
+  // sessionStorage. If another live tab answers with the same id, this tab
+  // must not silently reuse the key.
+  if('BroadcastChannel' in window){
+    var bc = new BroadcastChannel('ffa-intake-' + kind);
+    bc.postMessage({ type:'hello', tab: tabId });
+    bc.onmessage = function(ev){
+      if(ev.data && ev.data.type === 'hello' && ev.data.tab === tabId){ bc.postMessage({ type:'occupied', tab: tabId }); }
+      if(ev.data && ev.data.type === 'occupied' && ev.data.tab === tabId && !cloned){
+        cloned = true;
+        panel('<strong>This form was duplicated from another tab.</strong><br>The other tab may hold an unresolved submission reference. To avoid mixing two submissions under one reference, this tab will not reuse it.<br><button type="button" id="ffa-own">Start my own submission in this tab</button>');
+        var b = document.getElementById('ffa-own');
+        if(b) b.addEventListener('click', function(){ clearPending(); setKey(mint()); btn.disabled = false; panel('<strong>New reference ready.</strong><br>This tab now has its own submission reference. Fill in the form and submit once.'); });
+        if(pending) btn.disabled = true;
+      }
+    };
+  }
+  if(pending){
+    panel('<strong>A submission from this tab is still unresolved.</strong><br>Its outcome is unknown: it may have been saved. Its exact entries were kept in this tab so a retry can be identical.<br><button type="button" id="ffa-check">Check status</button> Then either press submit to retry the identical entries, or discard it below.<br><button type="button" id="ffa-discard">Discard and start a new submission</button>');
+    wireCheck();
+    var d = document.getElementById('ffa-discard');
+    if(d) d.addEventListener('click', function(){ clearPending(); setKey(mint()); panel('<strong>Discarded.</strong><br>The unresolved reference was dropped in this tab. If the original submission later arrives, mention that you discarded a reference so it can be reconciled. This tab now has a new reference.'); });
+  }
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var current = serialize();
+    if(pending && pending.payload !== current){
+      panel('<strong>Your entries differ from the unresolved submission.</strong><br>Sending the edit under the same reference is not safe: whichever version is stored first wins, and the other is refused as a conflict. Choose:<br><button type="button" id="ffa-retry-orig">Retry the original entries unchanged</button><br><button type="button" id="ffa-new-edit">Start a new submission with my edited entries</button>');
+      var ro = document.getElementById('ffa-retry-orig');
+      if(ro) ro.addEventListener('click', function(){ send(new URLSearchParams(pending.payload)); });
+      var ne = document.getElementById('ffa-new-edit');
+      if(ne) ne.addEventListener('click', function(){ clearPending(); setKey(mint()); form.querySelector('input[name="submission_id"]').value = id; send(new URLSearchParams(serialize())); });
+      return;
+    }
+    if(pending){ send(new URLSearchParams(pending.payload)); return; }
+    pending = { key: id, payload: current, state: 'unknown', attempts: 0, unknownSeen: false };
+    savePending();
+    send(new URLSearchParams(current));
+  });
+  function send(params){
+    if(pending){ pending.attempts = (pending.attempts || 0) + 1; savePending(); }
+    btn.disabled = true;
+    var controller = new AbortController();
+    var timer = setTimeout(function(){ controller.abort(); }, 15000);
+    fetch(form.action, { method:'POST', headers:{ 'x-intake-mode':'fetch' }, body: params, signal: controller.signal })
+      .then(function(r){ clearTimeout(timer); return r.json().then(function(j){ return {status:r.status, body:j}; }); })
+      .then(function(out){
+        if(out.status === 201 || (out.status === 200 && out.body.duplicate)){
+          var receipt = out.body.receipt_id;
+          clearPending(); setKey(mint());
+          if (typeof gtag === 'function') { gtag('event', 'form_receipt_confirmed', { form_type: kind }); }
+          panel('<strong>Thank you. Your submission is in.</strong><br>Receipt: ' + receipt + '. Keep this number. This receipt confirms we received your submission; it is not a callback.');
+        } else if(out.status === 409){
+          // A DIFFERENT payload holds this reference: it won the first
+          // commit, which may have come from a duplicated tab or a later
+          // attempt, not necessarily from this tab's first send. This
+          // tab's details were NOT stored under this reference, and the
+          // receipt proves nothing about this tab's payload. The snapshot
+          // is kept until the person chooses: reconcile by email, or
+          // start a genuinely new submission (fresh reference) carrying
+          // these details. Nothing is cleared automatically.
+          if(pending){ pending.state = 'conflict'; savePending(); }
+          btn.disabled = false;
+          panel('<strong>A different submission is stored under this reference.</strong><br>Receipt ' + out.body.receipt_id + ' exists, but it holds different details than the ones in this tab, so this tab\'s submission was not saved under this reference. That can happen if the form was duplicated in another tab, or another attempt committed first. Your details here are kept, not cleared.<br>If the stored record might be yours under different details, email hello@foundfromabove.com with this reference and ask for it to be reconciled.<br><button type="button" id="ffa-start-new">Start a new submission with my details</button>');
+          var b = document.getElementById('ffa-start-new');
+          if(b) b.addEventListener('click', function(){ clearPending(); setKey(mint()); form.requestSubmit(); });
+        } else if(out.status === 503 && out.body.error === 'not_stored_confirmed'){
+          // This attempt's rollback is proven. That settles nothing about
+          // other copies of this form: a cloned or suspended tab sharing
+          // this reference runs its own attempt, which may still commit.
+          // The snapshot is preserved; clearing happens only through a
+          // payload-aware status check or an explicit discard below.
+          btn.disabled = false;
+          panel('<strong>This attempt was proven not stored, but the reference stays unresolved.</strong><br>The rollback covers only the attempt made in this tab. Another copy of this form (a duplicated or suspended tab sharing this reference) may have an attempt still in flight that could still be saved, so this tab cannot declare the reference empty.<br><button type="button" id="ffa-check">Check status</button> <button type="button" id="ffa-discard">Discard this reference (only if no other copy of this form is open)</button>');
+          wireCheck();
+          var d = document.getElementById('ffa-discard');
+          if(d) d.addEventListener('click', function(){ clearPending(); panel('<strong>Reference discarded at your direction.</strong><br>If another copy of this form does complete a submission under it, that record will exist without this tab tracking it. Your entries are still in the form if you want to start a new submission.'); });
+        } else if(out.status === 503){
+          if(pending){ pending.unknownSeen = true; savePending(); }
+          btn.disabled = false;
+          panel(unknownHtml); wireCheck();
+        } else {
+          btn.disabled = false;
+          panel('<strong>This attempt was not accepted.</strong><br>Error: ' + (out.body.error || out.status) + '. If an earlier attempt from this tab is unresolved, it may still be saved: use the status check before assuming anything was lost.');
+          wireCheck();
+        }
+      })
+      .catch(function(){
+        clearTimeout(timer);
+        if(pending){ pending.unknownSeen = true; savePending(); }
+        btn.disabled = false;
+        if(!storageOk){
+          panel('<strong>We could not confirm your submission, and this browser could not keep your reference.</strong><br>The result is unknown. Do not resubmit in a new tab. Email hello@foundfromabove.com with your details and say your submission outcome is unknown, so it can be reconciled manually.');
+          return;
+        }
+        panel(unknownHtml); wireCheck();
+      });
+  }
+})();
+</script>
+</body>
+</html>

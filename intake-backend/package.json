@@ -1,0 +1,1 @@
+{"description":"Found From Above owned intake backend v2: Cloudflare Workers + D1 provisional target, review only, not deployed.","engines":{"node":">=22"},"name":"ffa-intake-backend-v2","private":true,"scripts":{"reconcile":"node scripts/reconcile.mjs","test":"node --test"},"type":"module","version":"0.2.0"}
